@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>UNI3D - In 3D & Thiết kế ngược theo yêu cầu</title>
-  <meta name="description" content="UNI3D - Dịch vụ in 3D FDM, thiết kế ngược (reverse engineering) và thiết kế 3D theo yêu cầu. Liên hệ 0822 207 472.">
+  <title>UNI3D - In 3D & Thiết kế theo yêu cầu</title>
+  <meta name="description" content="UNI3D - Dịch vụ in 3D FDM, thiết kế 3D theo yêu cầu. Liên hệ 0822 207 472.">
   <link rel="icon" href="logo.png">
   <style>
     :root {
@@ -44,6 +44,7 @@
     .hero-text h1 { font-size: 34px; color: var(--dark); }
     .hero-text h1 span { color: var(--orange); }
     .hero-text p { margin: 10px auto 22px; max-width: 650px; font-size: 17px; }
+    .hero-text .hero-addr { margin-top: -10px; font-weight: 600; color: var(--dark); }
     .btn {
       display: inline-block; padding: 12px 26px; border-radius: 30px;
       font-weight: 700; margin: 6px;
@@ -90,6 +91,16 @@
     .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; margin-top: 36px; }
     .step { background: #fff; border-radius: 12px; padding: 20px; text-align: center; border-top: 4px solid var(--orange); }
     .step b { display: block; font-size: 26px; color: var(--orange); }
+
+    /* Phần mềm hỗ trợ */
+    .software { margin-top: 40px; text-align: center; background: var(--light); border-radius: 14px; padding: 28px 20px; }
+    .software h3 { font-size: 22px; color: var(--dark); margin-bottom: 16px; }
+    .sw-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .sw {
+      background: #fff; border: 2px solid var(--orange); color: var(--dark);
+      font-weight: 700; padding: 10px 22px; border-radius: 30px;
+    }
+    .software p { margin-top: 14px; color: #555; font-size: 15px; }
 
     /* Bảng giá */
     .price-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; }
@@ -144,7 +155,7 @@
     <div class="nav-inner">
       <a href="#" class="brand"><img src="logo.png" alt="UNI3D"></a>
       <div class="nav-links">
-        <a href="#thiet-ke-nguoc">Thiết kế ngược</a>
+        <a href="#thiet-ke-nguoc">Thiết kế</a>
         <a href="#dich-vu-in">Dịch vụ in 3D</a>
         <a href="#bang-gia">Bảng giá</a>
         <a href="#lien-he">Liên hệ</a>
@@ -157,43 +168,44 @@
   <div class="hero">
     <img src="anhbia.jpg" alt="UNI3D - In 3D & thiết kế theo yêu cầu">
     <div class="hero-text">
-      <h1>In 3D & <span>Thiết kế ngược</span> theo yêu cầu</h1>
-      <p>Đo đạc, dựng lại mô hình 3D từ sản phẩm mẫu và in ra chi tiết hoàn chỉnh. Nhận in đồ án, phụ kiện, chi tiết cơ khí.</p>
+      <h1>In 3D & <span>Thiết kế</span> theo yêu cầu</h1>
+      <p>Thiết kế mô hình 3D trên SolidWorks, Inventor, Fusion 360, NX và in ra chi tiết hoàn chỉnh. Nhận in đồ án, phụ kiện, chi tiết cơ khí.</p>
+      <p class="hero-addr"><a href="https://maps.app.goo.gl/gzijbX7zTDg3BDVA7" target="_blank">📍 TP. Thủ Đức, TP. Hồ Chí Minh</a></p>
       <a href="#thiet-ke-nguoc" class="btn btn-orange">Xem sản phẩm</a>
       <a href="#lien-he" class="btn btn-green">Nhận báo giá</a>
     </div>
   </div>
 
-  <!-- ===== THIẾT KẾ NGƯỢC ===== -->
+  <!-- ===== THIẾT KẾ ===== -->
   <section id="thiet-ke-nguoc">
     <div class="container">
       <div class="section-title">
         <span class="tag tag-orange">Nổi bật</span>
-        <h2>Sản phẩm thiết kế ngược</h2>
+        <h2>Sản phẩm thiết kế</h2>
         <p>Từ một chi tiết mẫu, bản vẽ hay ý tưởng, UNI3D đo đạc, dựng lại mô hình 3D chính xác rồi in ra sản phẩm sử dụng được ngay.</p>
       </div>
 
       <div class="grid">
         <div class="card">
-          <img src="anh1.jpg" alt="Thiết kế ngược - xe mô hình">
+          <img src="anh1.jpg" alt="Thiết kế - xe mô hình">
           <div class="card-body">
-            <span class="badge badge-orange">Thiết kế ngược</span>
+            <span class="badge badge-orange">Thiết kế</span>
             <h3>Khung xe mô hình</h3>
             <p>Dựng lại khung, giá đỡ linh kiện cho xe mô hình điều khiển.</p>
           </div>
         </div>
         <div class="card">
-          <img src="anh2.jpg" alt="Thiết kế ngược - phụ kiện ống kính">
+          <img src="anh2.jpg" alt="Thiết kế - phụ kiện ống kính">
           <div class="card-body">
-            <span class="badge badge-orange">Thiết kế ngược</span>
+            <span class="badge badge-orange">Thiết kế</span>
             <h3>Phụ kiện ống kính máy ảnh</h3>
             <p>Đo theo kích thước ống kính thực tế, lắp vừa khít.</p>
           </div>
         </div>
         <div class="card">
-          <img src="anh5.jpg" alt="Thiết kế ngược - chóa tản sáng flash">
+          <img src="anh5.jpg" alt="Thiết kế - chóa tản sáng flash">
           <div class="card-body">
-            <span class="badge badge-orange">Thiết kế ngược</span>
+            <span class="badge badge-orange">Thiết kế</span>
             <h3>Chóa tản sáng cho đèn flash</h3>
             <p>Thiết kế theo đầu đèn flash, lắp đặt và sử dụng thực tế.</p>
           </div>
@@ -205,6 +217,18 @@
         <div class="step"><b>2</b>Đo đạc & dựng mô hình 3D</div>
         <div class="step"><b>3</b>Duyệt thiết kế, chỉnh sửa</div>
         <div class="step"><b>4</b>In 3D & giao hàng</div>
+      </div>
+
+      <!-- Phần mềm hỗ trợ -->
+      <div class="software">
+        <h3>Hỗ trợ thiết kế trên các phần mềm</h3>
+        <div class="sw-list">
+          <span class="sw">SolidWorks</span>
+          <span class="sw">Autodesk Inventor</span>
+          <span class="sw">Fusion 360</span>
+          <span class="sw">Siemens NX</span>
+        </div>
+        <p>Nhận và xuất file STEP, IGES, STL, bản vẽ 2D… theo yêu cầu.</p>
       </div>
     </div>
   </section>
@@ -266,7 +290,7 @@
         <img src="menu.png" alt="Bảng giá UNI3D" class="zoomable">
         <ul class="price-list">
           <li>In 3D FDM nhựa PETG <b>500đ / gram</b></li>
-          <li>Thiết kế ngược theo mẫu <b>Báo giá theo chi tiết</b></li>
+          <li>Thiết kế theo mẫu <b>Báo giá theo chi tiết</b></li>
           <li>Thiết kế 3D theo ý tưởng <b>Báo giá theo chi tiết</b></li>
           <li>Nhận in đồ án, phụ kiện, chi tiết cơ khí <b>✔</b></li>
           <li>Gửi file → nhận báo giá → đặt hàng <b>Nhanh chóng</b></li>
@@ -294,11 +318,16 @@
           <div class="value">UNI3D</div>
           <a href="https://www.facebook.com/tuyen.39959" target="_blank" class="btn btn-orange">Nhắn tin Facebook</a>
         </div>
+        <div class="contact-box">
+          <div class="label">Địa chỉ</div>
+          <div class="value">TP. Thủ Đức, TP.HCM</div>
+          <a href="https://maps.app.goo.gl/gzijbX7zTDg3BDVA7" target="_blank" class="btn btn-green">Xem bản đồ</a>
+        </div>
       </div>
     </div>
   </section>
 
-  <footer>© 2026 UNI3D · In 3D & Thiết kế theo yêu cầu · 0822 207 472</footer>
+  <footer>© 2026 UNI3D · In 3D & Thiết kế theo yêu cầu · <a href="https://maps.app.goo.gl/gzijbX7zTDg3BDVA7" target="_blank">📍 TP. Thủ Đức, TP.HCM</a> · 0822 207 472</footer>
 
   <!-- Nút liên hệ nổi -->
   <div class="float">
